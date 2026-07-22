@@ -20,3 +20,10 @@ Finally, the model is evaluated and tested on random images to visualize predict
 - Display **actual vs predicted labels with confidence**
 
 ---
+
+## 🎥 Tutorial
+
+Watch the complete tutorial on the CV Orbit YouTube channel.
+https://youtu.be/yaVOOi-DKA8
+
+⭐ If you find this project useful, don't forget to star the repository!
